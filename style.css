@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  margin: 10px auto;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  color: red;
+  text-align: center;
+}
+
+.btn-div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 25px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.yes-btn {
+  background-color: rgb(26, 226, 26);
+}
+
+.no-btn {
+  background-color: red;
+}
+
+.gif-div {
+  width: 100%;
+}
